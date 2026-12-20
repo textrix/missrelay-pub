@@ -62,4 +62,5 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-Questions about this policy: t3xtrix@gmail.com
+Questions about this policy can be asked publicly through [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose).
+For requests about your personal information, or anything you don't want to post publicly, email t3xtrix@gmail.com.

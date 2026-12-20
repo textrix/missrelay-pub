@@ -18,4 +18,9 @@ User guide in other languages:
 
 한국어: [사용 설명서](ko/manual/) · [개인정보처리방침](ko/privacy/)
 
-Contact: t3xtrix@gmail.com
+## Contact
+
+Questions, bug reports, suggestions and translation fixes: **[GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose)**. Pick a form and fill in every field; any language is fine.
+
+Issues are public. Never post your bot token, app password, chat ID, email addresses, phone numbers, contact names or message content.
+For private matters (privacy, security, purchases), email t3xtrix@gmail.com.

@@ -24,6 +24,8 @@ What it can't do:
 
 ## 2. Get started in 5 minutes
 
+<img src="{{ site.baseurl }}/manual-img/en/1-top.jpg" alt="Get started in 5 minutes" width="300">
+
 1. **Allow notification access** · Open the app, tap **Notification access settings** and turn on MissRelay. You're done when the top of the screen says "Notification access allowed".
 2. **Choose where to receive** · Set up Telegram ([section 3](#3-receive-in-telegram)), email ([section 4](#4-receive-by-email--pro)) or both, and check delivery with **Send test message** / **Send test email**.
 3. **Choose what to forward** · Under **Forwarding rules**, set up missed calls, SMS and other apps ([section 5](#5-forwarding-rules)).
@@ -44,6 +46,8 @@ You need a Telegram account and a **bot** that only you use. Making a bot is fre
 4. A bot can only message you after you message it first. You'll do that in the next step.
 
 ### 3-2. Add it to the app
+
+<img src="{{ site.baseurl }}/manual-img/en/2-telegram-email.jpg" alt="Add it to the app" width="300">
 
 1. Turn on **Send via Telegram**.
 2. Enter the **Bot token**.
@@ -72,6 +76,8 @@ It isn't the password you use to sign in. It's a **separate password your mail s
 An app password is a key to that entire mailbox. It is stored encrypted on the phone, but we recommend a **separate mail account just for alerts**.
 
 ### 4-2. Preparing each service
+
+<img src="{{ site.baseurl }}/manual-img/en/5-mail-providers.jpg" alt="Preparing each service" width="300">
 
 When you enter your address, the service is picked automatically and setup steps appear on screen. Gmail is listed first, then services from your phone's country.
 
@@ -106,6 +112,8 @@ The **subject is the first line** of the forwarded text and the body is the rest
 
 ### 5-1. Missed calls
 
+<img src="{{ site.baseurl }}/manual-img/en/3-rules.jpg" alt="Missed calls" width="300">
+
 | Setting | Description | |
 |---|---|---|
 | Forward missed calls immediately | Sends as soon as the default phone app shows a missed-call notification | |
@@ -128,6 +136,8 @@ The **subject is the first line** of the forwarded text and the body is the rest
 | Include content | Sends the message text too | |
 
 ### 5-3. Other apps (WhatsApp, Signal, LINE and more)
+
+<img src="{{ site.baseurl }}/manual-img/en/4-apps.jpg" alt="Other apps (WhatsApp, Signal, LINE and more)" width="300">
 
 1. Tap **Choose apps** and pick the apps you want alerts from. Apps that recently showed message notifications are at the top, marked "recent messages".
 2. All chosen apps **share** the rules below (forwarding mode, wait time, sender, content).
@@ -205,6 +215,8 @@ The latest result appears under the Telegram and email settings.
 
 ## 10. Language
 
+<img src="{{ site.baseurl }}/manual-img/en/6-languages.jpg" alt="Language" width="300">
+
 Under **Language** at the top of the settings screen, choose System default or one of 12 languages (English, Español, Português (Brasil), Français, Deutsch, Türkçe, Русский, Українська, Bahasa Indonesia, Tiếng Việt, 한국어, 日本語). Forwarded text (such as "SMS" and "Missed call") follows this language too. On Android 12 and earlier, the app follows the phone's language.
 
 ## 11. Free and Pro
@@ -254,3 +266,11 @@ Pro is a one-time purchase. With the same Google account it is restored automati
 - It works from notifications, so depending on the phone maker and app version it may miss something or misjudge it. It has been checked on a Galaxy S20 FE (Android 13) with Samsung Phone, Samsung Messages and KakaoTalk.
 - After a restart, or if the app is force-stopped, waiting notifications and retries may be lost.
 - When several missed calls are combined into one notification ("3 missed calls"), only the most recent one is used.
+
+## 14. Contact
+
+Send questions, bug reports, suggestions and translation fixes through [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose). Pick the form that fits and fill in every field. You can write in your own language.
+
+Issues are public. Never post the following; replace them with `xxx`, also in screenshots: Bot token, App password, Private chat ID, email addresses, phone numbers, contact names, message content.
+
+For anything you can't share publicly, use the email address in the [Privacy Policy](https://textrix.github.io/missrelay-pub/privacy/).

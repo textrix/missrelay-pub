@@ -24,6 +24,8 @@ Yapamadıkları:
 
 ## 2. 5 dakikada başlayın
 
+<img src="{{ site.baseurl }}/manual-img/tr/1-top.jpg" alt="5 dakikada başlayın" width="300">
+
 1. **Bildirim erişimine izin verin** · Uygulamayı açın, **Bildirim erişimi ayarları** düğmesine dokunun ve MissRelay'i açın. Ekranın üstünde "Bildirim erişimine izin verildi" yazıyorsa bu adım tamamdır.
 2. **Nerede alacağınızı seçin** · Telegram'ı ([bölüm 3](#3-telegramda-alma)), e-postayı ([bölüm 4](#4-e-posta-ile-alma--pro)) ya da ikisini birden kurun ve **Test mesajı gönder** / **Test e-postası gönder** ile ulaşıp ulaşmadığını kontrol edin.
 3. **Neyin iletileceğini seçin** · **İletme kuralları** altında cevapsız aramaları, SMS'i ve diğer uygulamaları ayarlayın ([bölüm 5](#5-neler-iletilir)).
@@ -44,6 +46,8 @@ Bir Telegram hesabına ve yalnızca sizin kullandığınız bir **bota** ihtiyac
 4. Bot size ancak siz ona önce mesaj gönderdikten sonra yazabilir. Bunu bir sonraki adımda yapacaksınız.
 
 ### 3-2. Uygulamaya ekleyin
+
+<img src="{{ site.baseurl }}/manual-img/tr/2-telegram-email.jpg" alt="Uygulamaya ekleyin" width="300">
 
 1. **Telegram ile gönder** seçeneğini açın.
 2. **Bot token'ı** alanına token'ı girin.
@@ -72,6 +76,8 @@ Oturum açarken kullandığınız şifre değildir. **E-posta hizmetinizin diğe
 Uygulama şifresi o posta kutusunun tamamının anahtarıdır. Telefonda şifrelenmiş olarak saklanır, ancak **yalnızca uyarılar için ayrı bir e-posta hesabı** kullanmanızı öneririz.
 
 ### 4-2. Hizmetlere göre hazırlık
+
+<img src="{{ site.baseurl }}/manual-img/tr/5-mail-providers.jpg" alt="Hizmetlere göre hazırlık" width="300">
 
 Adresinizi girdiğinizde hizmet otomatik olarak seçilir ve kurulum adımları ekranda görünür. Önce Gmail, ardından telefonunuzun ülkesindeki hizmetler listelenir.
 
@@ -106,6 +112,8 @@ Adresinizi girdiğinizde hizmet otomatik olarak seçilir ve kurulum adımları e
 
 ### 5-1. Cevapsız aramalar
 
+<img src="{{ site.baseurl }}/manual-img/tr/3-rules.jpg" alt="Cevapsız aramalar" width="300">
+
 | Ayar | Açıklama | |
 |---|---|---|
 | Cevapsız aramaları hemen ilet | Varsayılan telefon uygulaması cevapsız arama bildirimi gösterir göstermez gönderir | |
@@ -128,6 +136,8 @@ Adresinizi girdiğinizde hizmet otomatik olarak seçilir ve kurulum adımları e
 | İçeriği ekle | Mesaj metnini de gönderir | |
 
 ### 5-3. Diğer uygulamalar (WhatsApp, Signal, LINE ve diğerleri)
+
+<img src="{{ site.baseurl }}/manual-img/tr/4-apps.jpg" alt="Diğer uygulamalar (WhatsApp, Signal, LINE ve diğerleri)" width="300">
 
 1. **Uygulama seç** düğmesine dokunun ve uyarı almak istediğiniz uygulamaları seçin. Yakın zamanda mesaj bildirimi gösteren uygulamalar "son mesajlar" etiketiyle en üstte yer alır.
 2. Seçilen tüm uygulamalar aşağıdaki kuralları **ortak kullanır** (iletme modu, bekleme süresi, gönderen, içerik).
@@ -205,6 +215,8 @@ En son sonuç Telegram ve e-posta ayarlarının altında görünür.
 
 ## 10. Dil
 
+<img src="{{ site.baseurl }}/manual-img/tr/6-languages.jpg" alt="Dil" width="300">
+
 Ayarlar ekranının üstündeki **Dil** bölümünden Sistem varsayılanı seçeneğini veya 12 dilden birini seçin (English, Español, Português (Brasil), Français, Deutsch, Türkçe, Русский, Українська, Bahasa Indonesia, Tiếng Việt, 한국어, 日本語). İletilen metin ("SMS" ve "Cevapsız arama" gibi) de bu dili izler. Android 12 ve öncesinde uygulama telefonun dilini kullanır.
 
 ## 11. Ücretsiz ve Pro
@@ -254,3 +266,11 @@ Pro tek seferlik bir satın almadır. Aynı Google hesabını kullandığınızd
 - Bildirimler üzerinden çalıştığı için telefon üreticisine ve uygulama sürümüne bağlı olarak bir şeyi kaçırabilir veya yanlış değerlendirebilir. Galaxy S20 FE (Android 13) üzerinde Samsung Telefon, Samsung Mesajlar ve KakaoTalk ile denenmiştir.
 - Yeniden başlatmadan sonra veya uygulama zorla durdurulursa bekleyen bildirimler ve yeniden denemeler kaybolabilir.
 - Birden fazla cevapsız arama tek bir bildirimde birleştirildiğinde ("3 cevapsız arama"), yalnızca en sonuncusu kullanılır.
+
+## 14. Bize ulaşın
+
+Sorularınızı, hata bildirimlerinizi, önerilerinizi ve çeviri düzeltmelerinizi [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose) üzerinden gönderin. Uygun formu seçip tüm alanları doldurun. Türkçe yazabilirsiniz.
+
+Issue'lar herkese açıktır. Aşağıdakileri asla paylaşmayın; ekran görüntüleri dahil, yerlerine `xxx` yazın: bot token'ı, uygulama şifresi, özel sohbet kimliği, e-posta adresleri, telefon numaraları, kişi adları, mesaj içerikleri.
+
+Herkese açık paylaşamayacağınız konular için [Gizlilik Politikası (İngilizce)](https://textrix.github.io/missrelay-pub/privacy/) sayfasındaki e-posta adresini kullanın.

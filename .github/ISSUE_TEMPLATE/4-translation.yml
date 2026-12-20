@@ -1,0 +1,61 @@
+name: Translation fix
+description: Wrong or unnatural text in the app, the user guide or the store listing.
+title: "[Translation] "
+labels: ["documentation"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English
+        - Español
+        - Português (Brasil)
+        - Français
+        - Deutsch
+        - Türkçe
+        - Русский
+        - Українська
+        - Bahasa Indonesia
+        - Tiếng Việt
+        - 한국어
+        - 日本語
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - App screen
+        - Forwarded message text
+        - User guide
+        - Store listing
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Exact place
+      description: Button or section name, or the user guide section number.
+      placeholder: "User guide 4-2, Yandex row"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Copy it exactly.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: For example, the real menu on the phone or website is named differently.

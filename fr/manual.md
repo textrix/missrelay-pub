@@ -24,6 +24,8 @@ Ce qu'il ne peut pas faire :
 
 ## 2. Démarrer en 5 minutes
 
+<img src="{{ site.baseurl }}/manual-img/fr/1-top.jpg" alt="Démarrer en 5 minutes" width="300">
+
 1. **Autoriser l'accès aux notifications** · Ouvrez l'application, appuyez sur **Paramètres d'accès aux notifications** et activez MissRelay. C'est bon quand le haut de l'écran indique « Accès aux notifications autorisé ».
 2. **Choisir où recevoir** · Configurez Telegram ([section 3](#3-recevoir-dans-telegram)), l'e-mail ([section 4](#4-recevoir-par-e-mail--pro)) ou les deux, puis vérifiez la réception avec **Envoyer un message test** / **Envoyer un e-mail test**.
 3. **Choisir quoi transférer** · Sous **Règles de transfert**, configurez les appels manqués, les SMS et les autres applis ([section 5](#5-règles-de-transfert)).
@@ -44,6 +46,8 @@ Il vous faut un compte Telegram et un **bot** que vous êtes seul à utiliser. C
 4. Un bot ne peut vous écrire qu'après que vous lui avez écrit en premier. Vous le ferez à l'étape suivante.
 
 ### 3-2. L'ajouter à l'application
+
+<img src="{{ site.baseurl }}/manual-img/fr/2-telegram-email.jpg" alt="L'ajouter à l'application" width="300">
 
 1. Activez **Envoyer via Telegram**.
 2. Saisissez le **Jeton du bot**.
@@ -72,6 +76,8 @@ Ce n'est pas le mot de passe que vous utilisez pour vous connecter. C'est un **m
 Un mot de passe d'application est une clé qui ouvre toute la boîte mail. Il est stocké chiffré sur le téléphone, mais nous recommandons un **compte de messagerie distinct réservé aux alertes**.
 
 ### 4-2. Préparer chaque service
+
+<img src="{{ site.baseurl }}/manual-img/fr/5-mail-providers.jpg" alt="Préparer chaque service" width="300">
 
 Quand vous saisissez votre adresse, le service est détecté automatiquement et les étapes de configuration s'affichent à l'écran. Gmail apparaît en premier, puis les services du pays de votre téléphone.
 
@@ -106,6 +112,8 @@ L'**objet correspond à la première ligne** du texte transféré et le corps co
 
 ### 5-1. Appels manqués
 
+<img src="{{ site.baseurl }}/manual-img/fr/3-rules.jpg" alt="Appels manqués" width="300">
+
 | Paramètre | Description | |
 |---|---|---|
 | Transférer immédiatement les appels manqués | Envoie dès que l'appli Téléphone par défaut affiche une notification d'appel manqué | |
@@ -128,6 +136,8 @@ L'**objet correspond à la première ligne** du texte transféré et le corps co
 | Inclure le contenu | Envoie aussi le texte du message | |
 
 ### 5-3. Autres applis (WhatsApp, Signal, LINE et autres)
+
+<img src="{{ site.baseurl }}/manual-img/fr/4-apps.jpg" alt="Autres applis (WhatsApp, Signal, LINE et autres)" width="300">
 
 1. Appuyez sur **Choisir des applis** et sélectionnez les applis dont vous voulez recevoir les alertes. Les applis ayant récemment affiché des notifications de messages apparaissent en haut, avec la mention « messages récents ».
 2. Toutes les applis choisies **partagent** les règles ci-dessous (mode de transfert, délai, expéditeur, contenu).
@@ -205,6 +215,8 @@ Le dernier résultat s'affiche sous les paramètres Telegram et e-mail.
 
 ## 10. Langue
 
+<img src="{{ site.baseurl }}/manual-img/fr/6-languages.jpg" alt="Langue" width="300">
+
 Sous **Langue**, en haut de l'écran des paramètres, choisissez « Langue par défaut du système » ou l'une des 12 langues (English, Español, Português (Brasil), Français, Deutsch, Türkçe, Русский, Українська, Bahasa Indonesia, Tiếng Việt, 한국어, 日本語). Le texte transféré (comme « SMS » et « Appel manqué ») suit aussi cette langue. Sur Android 12 et versions antérieures, l'application suit la langue du téléphone.
 
 ## 11. Gratuit et Pro
@@ -254,3 +266,11 @@ Pro est un achat unique. Avec le même compte Google, il est restauré automatiq
 - L'application fonctionne à partir des notifications : selon le fabricant du téléphone et la version des applis, elle peut manquer quelque chose ou mal l'interpréter. Elle a été testée sur un Galaxy S20 FE (Android 13) avec Samsung Phone, Samsung Messages et KakaoTalk.
 - Après un redémarrage, ou si l'application est arrêtée de force, les notifications et nouveaux essais en attente peuvent être perdus.
 - Quand plusieurs appels manqués sont regroupés en une seule notification (« 3 appels manqués »), seul le plus récent est pris en compte.
+
+## 14. Contact
+
+Pour les questions, les signalements de bugs, les suggestions et les corrections de traduction, utilisez [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose). Choisissez le formulaire adapté et remplissez tous les champs. Vous pouvez écrire en français.
+
+Les issues sont publiques. Ne publiez jamais les éléments suivants ; remplacez-les par `xxx`, y compris dans les captures d'écran : Jeton du bot, Mot de passe d'application, ID de la discussion privée, adresses e-mail, numéros de téléphone, noms de contacts, contenu des messages.
+
+Pour ce que vous ne pouvez pas partager publiquement, utilisez l'adresse e-mail indiquée dans la [politique de confidentialité (en anglais)](https://textrix.github.io/missrelay-pub/privacy/).

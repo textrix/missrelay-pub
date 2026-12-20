@@ -24,6 +24,8 @@ O que ele não faz:
 
 ## 2. Comece em 5 minutos
 
+<img src="{{ site.baseurl }}/manual-img/pt-BR/1-top.jpg" alt="Comece em 5 minutos" width="300">
+
 1. **Permita o acesso a notificações** · Abra o app, toque em **Configurações de acesso a notificações** e ative o MissRelay. Pronto quando o topo da tela mostrar "Acesso a notificações permitido".
 2. **Escolha onde receber** · Configure o Telegram ([seção 3](#3-receber-no-telegram)), o e-mail ([seção 4](#4-receber-por-e-mail--pro)) ou os dois, e confira a entrega com **Enviar mensagem de teste** / **Enviar e-mail de teste**.
 3. **Escolha o que encaminhar** · Em **Regras de encaminhamento**, configure chamadas perdidas, SMS e outros apps ([seção 5](#5-regras-de-encaminhamento)).
@@ -44,6 +46,8 @@ Você precisa de uma conta do Telegram e de um **bot** que só você usa. Criar 
 4. Um bot só pode mandar mensagens para você depois que você mandar uma mensagem para ele primeiro. Você vai fazer isso no próximo passo.
 
 ### 3-2. Adicionar ao app
+
+<img src="{{ site.baseurl }}/manual-img/pt-BR/2-telegram-email.jpg" alt="Adicionar ao app" width="300">
 
 1. Ative **Enviar pelo Telegram**.
 2. Digite o **Token do bot**.
@@ -72,6 +76,8 @@ Não é a senha que você usa para entrar na conta. É uma **senha separada que 
 Uma senha de app é a chave de toda essa caixa de e-mail. Ela fica criptografada no celular, mas recomendamos uma **conta de e-mail separada só para alertas**.
 
 ### 4-2. Preparar cada serviço
+
+<img src="{{ site.baseurl }}/manual-img/pt-BR/5-mail-providers.jpg" alt="Preparar cada serviço" width="300">
 
 Quando você digita o seu endereço, o serviço é escolhido automaticamente e os passos de configuração aparecem na tela. O Gmail aparece primeiro, depois os serviços do país do seu celular.
 
@@ -106,6 +112,8 @@ O **assunto é a primeira linha** do texto encaminhado e o corpo é o resto. O n
 
 ### 5-1. Chamadas perdidas
 
+<img src="{{ site.baseurl }}/manual-img/pt-BR/3-rules.jpg" alt="Chamadas perdidas" width="300">
+
 | Configuração | Descrição | |
 |---|---|---|
 | Encaminhar chamadas perdidas na hora | Envia assim que o app de telefone padrão mostra uma notificação de chamada perdida | |
@@ -128,6 +136,8 @@ O **assunto é a primeira linha** do texto encaminhado e o corpo é o resto. O n
 | Incluir conteúdo | Envia também o texto da mensagem | |
 
 ### 5-3. Outros apps (WhatsApp, Signal, LINE e outros)
+
+<img src="{{ site.baseurl }}/manual-img/pt-BR/4-apps.jpg" alt="Outros apps (WhatsApp, Signal, LINE e outros)" width="300">
 
 1. Toque em **Escolher apps** e escolha os apps dos quais você quer receber alertas. Os apps que mostraram notificações de mensagens recentemente ficam no topo, marcados com "mensagens recentes".
 2. Todos os apps escolhidos **compartilham** as regras abaixo (modo de encaminhamento, tempo de espera, remetente, conteúdo).
@@ -205,6 +215,8 @@ O resultado mais recente aparece embaixo das configurações do Telegram e do e-
 
 ## 10. Idioma
 
+<img src="{{ site.baseurl }}/manual-img/pt-BR/6-languages.jpg" alt="Idioma" width="300">
+
 Em **Idioma**, no topo da tela de configurações, escolha Padrão do sistema ou um dos 12 idiomas (English, Español, Português (Brasil), Français, Deutsch, Türkçe, Русский, Українська, Bahasa Indonesia, Tiếng Việt, 한국어, 日本語). O texto encaminhado (como "SMS" e "Chamada perdida") também segue esse idioma. No Android 12 e anteriores, o app segue o idioma do celular.
 
 ## 11. Gratuito e Pro
@@ -254,3 +266,11 @@ O Pro é uma compra única. Com a mesma conta do Google, ele é restaurado autom
 - Ele funciona a partir das notificações, então, dependendo do fabricante do celular e da versão do app, pode deixar algo passar ou interpretar errado. Foi testado em um Galaxy S20 FE (Android 13) com Samsung Phone, Samsung Messages e KakaoTalk.
 - Depois de reiniciar o celular, ou se o app for forçado a parar, as notificações em espera e as novas tentativas podem se perder.
 - Quando várias chamadas perdidas são agrupadas em uma única notificação ("3 chamadas perdidas"), só a mais recente é usada.
+
+## 14. Contato
+
+Envie perguntas, relatos de bugs, sugestões e correções de tradução pelo [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose). Escolha o formulário adequado e preencha todos os campos. Você pode escrever em português.
+
+As issues são públicas. Nunca publique o seguinte; substitua por `xxx`, também nas capturas de tela: Token do bot, Senha de app, ID do chat privado, endereços de e-mail, números de telefone, nomes de contatos, conteúdo das mensagens.
+
+Para o que você não pode compartilhar publicamente, use o e-mail da [Política de Privacidade (em inglês)](https://textrix.github.io/missrelay-pub/privacy/).

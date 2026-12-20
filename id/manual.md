@@ -24,6 +24,8 @@ Yang tidak bisa dilakukan:
 
 ## 2. Mulai dalam 5 menit
 
+<img src="{{ site.baseurl }}/manual-img/id/1-top.jpg" alt="Mulai dalam 5 menit" width="300">
+
 1. **Izinkan akses notifikasi** · Buka aplikasi, ketuk **Setelan akses notifikasi**, lalu aktifkan MissRelay. Selesai jika bagian atas layar menampilkan "Akses notifikasi diizinkan".
 2. **Pilih tempat menerima** · Siapkan Telegram ([bagian 3](#3-menerima-di-telegram)), email ([bagian 4](#4-menerima-lewat-email--pro)), atau keduanya, lalu periksa pengiriman dengan **Kirim pesan uji** / **Kirim email uji**.
 3. **Pilih apa yang diteruskan** · Di **Aturan penerusan**, atur panggilan tak terjawab, SMS, dan aplikasi lain ([bagian 5](#5-aturan-penerusan)).
@@ -44,6 +46,8 @@ Anda memerlukan akun Telegram dan **bot** yang hanya Anda gunakan. Membuat bot i
 4. Bot hanya bisa mengirim pesan kepada Anda setelah Anda mengirim pesan lebih dulu. Itu akan Anda lakukan di langkah berikutnya.
 
 ### 3-2. Menambahkannya ke aplikasi
+
+<img src="{{ site.baseurl }}/manual-img/id/2-telegram-email.jpg" alt="Menambahkannya ke aplikasi" width="300">
 
 1. Aktifkan **Kirim lewat Telegram**.
 2. Masukkan **Token bot**.
@@ -72,6 +76,8 @@ Ini bukan sandi yang Anda pakai untuk login. Ini adalah **sandi terpisah yang di
 Sandi aplikasi adalah kunci untuk seluruh kotak surat tersebut. Sandi disimpan terenkripsi di ponsel, tetapi kami menyarankan **akun email terpisah khusus untuk notifikasi**.
 
 ### 4-2. Persiapan untuk tiap layanan
+
+<img src="{{ site.baseurl }}/manual-img/id/5-mail-providers.jpg" alt="Persiapan untuk tiap layanan" width="300">
 
 Saat Anda memasukkan alamat, layanan dipilih otomatis dan langkah-langkah penyiapan muncul di layar. Gmail ada di urutan pertama, lalu layanan dari negara ponsel Anda.
 
@@ -106,6 +112,8 @@ Saat Anda memasukkan alamat, layanan dipilih otomatis dan langkah-langkah penyia
 
 ### 5-1. Panggilan tak terjawab
 
+<img src="{{ site.baseurl }}/manual-img/id/3-rules.jpg" alt="Panggilan tak terjawab" width="300">
+
 | Setelan | Penjelasan | |
 |---|---|---|
 | Langsung teruskan panggilan tak terjawab | Mengirim begitu aplikasi telepon default menampilkan notifikasi panggilan tak terjawab | |
@@ -128,6 +136,8 @@ Saat Anda memasukkan alamat, layanan dipilih otomatis dan langkah-langkah penyia
 | Sertakan isi | Ikut mengirim teks pesan | |
 
 ### 5-3. Aplikasi lain (WhatsApp, Signal, LINE, dan lainnya)
+
+<img src="{{ site.baseurl }}/manual-img/id/4-apps.jpg" alt="Aplikasi lain (WhatsApp, Signal, LINE, dan lainnya)" width="300">
 
 1. Ketuk **Pilih aplikasi** dan pilih aplikasi yang notifikasinya ingin Anda terima. Aplikasi yang baru-baru ini menampilkan notifikasi pesan ada di paling atas, dengan tanda "pesan terbaru".
 2. Semua aplikasi yang dipilih **memakai bersama** aturan di bawah (mode penerusan, waktu tunggu, pengirim, isi).
@@ -205,6 +215,8 @@ Hasil terakhir ditampilkan di bawah setelan Telegram dan email.
 
 ## 10. Bahasa
 
+<img src="{{ site.baseurl }}/manual-img/id/6-languages.jpg" alt="Bahasa" width="300">
+
 Di **Bahasa** di bagian atas layar setelan, pilih Default sistem atau salah satu dari 12 bahasa (English, Español, Português (Brasil), Français, Deutsch, Türkçe, Русский, Українська, Bahasa Indonesia, Tiếng Việt, 한국어, 日本語). Teks yang diteruskan (seperti "SMS" dan "Panggilan tak terjawab") juga mengikuti bahasa ini. Di Android 12 dan yang lebih lama, aplikasi mengikuti bahasa ponsel.
 
 ## 11. Gratis dan Pro
@@ -254,3 +266,11 @@ Pro adalah pembelian sekali bayar. Dengan akun Google yang sama, Pro dipulihkan 
 - MissRelay bekerja berdasarkan notifikasi, jadi tergantung merek ponsel dan versi aplikasi, ada kemungkinan sesuatu terlewat atau salah dikenali. MissRelay sudah diperiksa di Galaxy S20 FE (Android 13) dengan Samsung Phone, Samsung Messages, dan KakaoTalk.
 - Setelah ponsel dimulai ulang, atau jika aplikasi dihentikan paksa, notifikasi yang menunggu dan percobaan ulang bisa hilang.
 - Jika beberapa panggilan tak terjawab digabung menjadi satu notifikasi ("3 panggilan tak terjawab"), hanya yang terbaru yang digunakan.
+
+## 14. Hubungi kami
+
+Kirim pertanyaan, laporan bug, saran, dan perbaikan terjemahan lewat [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose). Pilih formulir yang sesuai dan isi semua kolom. Anda boleh menulis dalam bahasa Indonesia.
+
+Issue dapat dilihat siapa saja. Jangan pernah memposting hal berikut; ganti dengan `xxx`, termasuk di tangkapan layar: token bot, sandi aplikasi, ID chat pribadi, alamat email, nomor telepon, nama kontak, isi pesan.
+
+Untuk hal yang tidak bisa dibagikan secara publik, gunakan alamat email di [Kebijakan Privasi (bahasa Inggris)](https://textrix.github.io/missrelay-pub/privacy/).

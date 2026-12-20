@@ -1,0 +1,41 @@
+name: Question
+description: Ask how to set up or use MissRelay.
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or in your own language.
+
+        **Issues are public.** Never post your bot token, app password, chat ID, email addresses, phone numbers, contact names or message content. Replace them with `xxx`.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried
+      description: Which section of the user guide you followed, and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and Android version
+      placeholder: "Pixel 8, Android 15"
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      placeholder: "1.0.0"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed tokens, passwords, chat IDs, addresses, phone numbers, names and message content.
+          required: true

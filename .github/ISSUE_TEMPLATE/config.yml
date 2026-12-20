@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://textrix.github.io/missrelay-pub/manual/
+    about: Setup steps, forwarding rules and troubleshooting, in 12 languages. Please check it first.
+  - name: Private matter (privacy, security, purchase)
+    url: https://textrix.github.io/missrelay-pub/privacy/
+    about: Don't post it here. Use the email address in the Privacy Policy.

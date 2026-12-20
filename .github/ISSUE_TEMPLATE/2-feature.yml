@@ -1,0 +1,49 @@
+name: Feature request
+description: Suggest something new or a change.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or in your own language. Issues are public, so leave out personal details.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Missed calls
+        - SMS
+        - Other apps (messengers)
+        - Telegram
+        - Email
+        - Message format
+        - Settings screen
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: Describe the situation and what is missing today.
+      placeholder: "When I'm in a meeting, I want ..."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could work
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do now instead
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues for the same idea.
+          required: true

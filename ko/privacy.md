@@ -62,4 +62,5 @@ MissRelay Pro는 Google Play를 통해 판매합니다. 결제는 Google이 처�
 
 ## 문의
 
-이 방침에 관한 문의: t3xtrix@gmail.com
+이 방침에 관한 질문은 [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose)에 공개로 남길 수 있습니다.
+개인정보에 관한 요청이나 공개하기 어려운 내용은 t3xtrix@gmail.com 으로 메일을 보내 주세요.

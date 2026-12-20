@@ -24,6 +24,8 @@ Was es nicht kann:
 
 ## 2. In 5 Minuten loslegen
 
+<img src="{{ site.baseurl }}/manual-img/de/1-top.jpg" alt="In 5 Minuten loslegen" width="300">
+
 1. **Benachrichtigungszugriff erlauben** · Öffne die App, tippe auf **Einstellungen für Benachrichtigungszugriff** und schalte MissRelay ein. Fertig, wenn oben auf dem Bildschirm „Benachrichtigungszugriff erlaubt“ steht.
 2. **Empfangsweg wählen** · Richte Telegram ([Abschnitt 3](#3-in-telegram-empfangen)), E-Mail ([Abschnitt 4](#4-per-e-mail-empfangen--pro)) oder beides ein und prüfe den Empfang mit **Testnachricht senden** / **Test-E-Mail senden**.
 3. **Festlegen, was weitergeleitet wird** · Richte unter **Weiterleitungsregeln** verpasste Anrufe, SMS und andere Apps ein ([Abschnitt 5](#5-weiterleitungsregeln)).
@@ -44,6 +46,8 @@ Du brauchst ein Telegram-Konto und einen **Bot**, den nur du nutzt. Einen Bot zu
 4. Ein Bot kann dir erst schreiben, nachdem du ihm zuerst geschrieben hast. Das machst du im nächsten Schritt.
 
 ### 3-2. In der App eintragen
+
+<img src="{{ site.baseurl }}/manual-img/de/2-telegram-email.jpg" alt="In der App eintragen" width="300">
 
 1. Schalte **Über Telegram senden** ein.
 2. Gib das **Bot-Token** ein.
@@ -72,6 +76,8 @@ Es ist nicht das Passwort, mit dem du dich anmeldest. Es ist ein **separates Pas
 Ein App-Passwort ist ein Schlüssel zum gesamten Postfach. Es wird verschlüsselt auf dem Smartphone gespeichert, trotzdem empfehlen wir ein **eigenes E-Mail-Konto nur für Benachrichtigungen**.
 
 ### 4-2. Vorbereitung je Anbieter
+
+<img src="{{ site.baseurl }}/manual-img/de/5-mail-providers.jpg" alt="Vorbereitung je Anbieter" width="300">
 
 Wenn du deine Adresse eingibst, wird der Anbieter automatisch erkannt und die Einrichtungsschritte erscheinen auf dem Bildschirm. Gmail steht an erster Stelle, danach folgen Anbieter aus dem Land deines Smartphones.
 
@@ -106,6 +112,8 @@ Der **Betreff ist die erste Zeile** des weitergeleiteten Texts, der Rest steht i
 
 ### 5-1. Verpasste Anrufe
 
+<img src="{{ site.baseurl }}/manual-img/de/3-rules.jpg" alt="Verpasste Anrufe" width="300">
+
 | Einstellung | Beschreibung | |
 |---|---|---|
 | Verpasste Anrufe sofort weiterleiten | Sendet, sobald die Standard-Telefon-App eine Benachrichtigung über einen verpassten Anruf anzeigt | |
@@ -128,6 +136,8 @@ Der **Betreff ist die erste Zeile** des weitergeleiteten Texts, der Rest steht i
 | Inhalt mitsenden | Sendet auch den Nachrichtentext | |
 
 ### 5-3. Andere Apps (WhatsApp, Signal, LINE und mehr)
+
+<img src="{{ site.baseurl }}/manual-img/de/4-apps.jpg" alt="Andere Apps (WhatsApp, Signal, LINE und mehr)" width="300">
 
 1. Tippe auf **Apps auswählen** und wähle die Apps, von denen du Benachrichtigungen erhalten willst. Apps, die kürzlich Nachrichten-Benachrichtigungen angezeigt haben, stehen oben und sind mit „letzte Nachrichten“ markiert.
 2. Alle ausgewählten Apps **teilen sich** die folgenden Regeln (Weiterleitungsmodus, Wartezeit, Absender, Inhalt).
@@ -205,6 +215,8 @@ Das letzte Ergebnis wird unter den Telegram- und E-Mail-Einstellungen angezeigt.
 
 ## 10. Sprache
 
+<img src="{{ site.baseurl }}/manual-img/de/6-languages.jpg" alt="Sprache" width="300">
+
 Unter **Sprache** oben im Einstellungsbildschirm kannst du „Systemstandard“ oder eine von 12 Sprachen wählen (English, Español, Português (Brasil), Français, Deutsch, Türkçe, Русский, Українська, Bahasa Indonesia, Tiếng Việt, 한국어, 日本語). Der weitergeleitete Text (z. B. „SMS“ und „Verpasster Anruf“) folgt ebenfalls dieser Sprache. Unter Android 12 und älter folgt die App der Sprache des Smartphones.
 
 ## 11. Kostenlos und Pro
@@ -254,3 +266,11 @@ Pro ist ein Einmalkauf. Mit demselben Google-Konto wird es nach einer Neuinstall
 - Die App arbeitet mit Benachrichtigungen. Je nach Hersteller und App-Version kann sie daher etwas verpassen oder falsch einordnen. Getestet wurde sie auf einem Galaxy S20 FE (Android 13) mit Samsung Phone, Samsung Messages und KakaoTalk.
 - Nach einem Neustart oder wenn die App zwangsweise beendet wird, können wartende Benachrichtigungen und erneute Versuche verloren gehen.
 - Werden mehrere verpasste Anrufe zu einer Benachrichtigung zusammengefasst („3 verpasste Anrufe“), wird nur der neueste verwendet.
+
+## 14. Kontakt
+
+Fragen, Fehlerberichte, Vorschläge und Übersetzungskorrekturen kannst du über [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose) einreichen. Wähle das passende Formular und fülle alle Felder aus. Du kannst auf Deutsch schreiben.
+
+Issues sind öffentlich. Veröffentliche niemals Folgendes, sondern ersetze es durch `xxx`, auch in Screenshots: Bot-Token, App-Passwort, Privatchat-ID, E-Mail-Adressen, Telefonnummern, Kontaktnamen, Nachrichteninhalte.
+
+Für alles, was du nicht öffentlich teilen kannst, nutze die E-Mail-Adresse in der [Datenschutzerklärung (auf Englisch)](https://textrix.github.io/missrelay-pub/privacy/).

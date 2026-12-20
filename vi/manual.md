@@ -24,6 +24,8 @@ Những gì ứng dụng không làm được:
 
 ## 2. Bắt đầu trong 5 phút
 
+<img src="{{ site.baseurl }}/manual-img/vi/1-top.jpg" alt="Bắt đầu trong 5 phút" width="300">
+
 1. **Cho phép truy cập thông báo** · Mở ứng dụng, nhấn **Cài đặt quyền truy cập thông báo** và bật MissRelay. Xong khi phía trên màn hình hiện "Đã cho phép truy cập thông báo".
 2. **Chọn nơi nhận** · Thiết lập Telegram ([mục 3](#3-nhận-qua-telegram)), email ([mục 4](#4-nhận-qua-email--pro)) hoặc cả hai, rồi kiểm tra bằng **Gửi tin nhắn thử** / **Gửi email thử**.
 3. **Chọn nội dung cần chuyển tiếp** · Trong **Quy tắc chuyển tiếp**, thiết lập cuộc gọi nhỡ, SMS và ứng dụng khác ([mục 5](#5-quy-tắc-chuyển-tiếp)).
@@ -44,6 +46,8 @@ Bạn cần một tài khoản Telegram và một **bot** chỉ mình bạn dùn
 4. Bot chỉ có thể nhắn cho bạn sau khi bạn nhắn cho nó trước. Bạn sẽ làm việc đó ở bước tiếp theo.
 
 ### 3-2. Thêm vào ứng dụng
+
+<img src="{{ site.baseurl }}/manual-img/vi/2-telegram-email.jpg" alt="Thêm vào ứng dụng" width="300">
 
 1. Bật **Gửi qua Telegram**.
 2. Nhập **Token bot**.
@@ -72,6 +76,8 @@ MissRelay **gửi thư từ tài khoản email của chính bạn đến chính 
 Mật khẩu ứng dụng là chìa khóa mở toàn bộ hộp thư đó. Mật khẩu được mã hóa và lưu trên điện thoại, nhưng bạn nên dùng **một tài khoản email riêng chỉ để nhận cảnh báo**.
 
 ### 4-2. Chuẩn bị cho từng dịch vụ
+
+<img src="{{ site.baseurl }}/manual-img/vi/5-mail-providers.jpg" alt="Chuẩn bị cho từng dịch vụ" width="300">
 
 Khi bạn nhập địa chỉ, dịch vụ sẽ được chọn tự động và các bước thiết lập hiện trên màn hình. Gmail được xếp đầu tiên, sau đó là các dịch vụ thuộc quốc gia của điện thoại.
 
@@ -106,6 +112,8 @@ Khi bạn nhập địa chỉ, dịch vụ sẽ được chọn tự động và
 
 ### 5-1. Cuộc gọi nhỡ
 
+<img src="{{ site.baseurl }}/manual-img/vi/3-rules.jpg" alt="Cuộc gọi nhỡ" width="300">
+
 | Cài đặt | Mô tả | |
 |---|---|---|
 | Chuyển tiếp cuộc gọi nhỡ ngay | Gửi ngay khi ứng dụng điện thoại mặc định hiện thông báo cuộc gọi nhỡ | |
@@ -128,6 +136,8 @@ Khi bạn nhập địa chỉ, dịch vụ sẽ được chọn tự động và
 | Kèm nội dung | Gửi kèm nội dung tin nhắn | |
 
 ### 5-3. Ứng dụng khác (Zalo, Messenger, WhatsApp và nhiều ứng dụng khác)
+
+<img src="{{ site.baseurl }}/manual-img/vi/4-apps.jpg" alt="Ứng dụng khác (Zalo, Messenger, WhatsApp và nhiều ứng dụng khác)" width="300">
 
 1. Nhấn **Chọn ứng dụng** và chọn các ứng dụng bạn muốn nhận cảnh báo. Các ứng dụng gần đây có thông báo tin nhắn được xếp lên đầu, kèm nhãn "tin nhắn gần đây".
 2. Tất cả ứng dụng đã chọn **dùng chung** các quy tắc bên dưới (chế độ chuyển tiếp, thời gian chờ, người gửi, nội dung).
@@ -205,6 +215,8 @@ Kết quả gần nhất hiện bên dưới phần cài đặt Telegram và ema
 
 ## 10. Ngôn ngữ
 
+<img src="{{ site.baseurl }}/manual-img/vi/6-languages.jpg" alt="Ngôn ngữ" width="300">
+
 Trong mục **Ngôn ngữ** ở đầu màn hình cài đặt, hãy chọn Mặc định của hệ thống hoặc một trong 12 ngôn ngữ (English, Español, Português (Brasil), Français, Deutsch, Türkçe, Русский, Українська, Bahasa Indonesia, Tiếng Việt, 한국어, 日本語). Văn bản chuyển tiếp (như "SMS" và "Cuộc gọi nhỡ") cũng theo ngôn ngữ này. Trên Android 12 trở xuống, ứng dụng theo ngôn ngữ của điện thoại.
 
 ## 11. Miễn phí và Pro
@@ -254,3 +266,11 @@ Pro là gói mua một lần. Với cùng một tài khoản Google, Pro đượ
 - Ứng dụng hoạt động dựa trên thông báo, nên tùy hãng điện thoại và phiên bản ứng dụng, đôi khi có thể bỏ sót hoặc nhận định sai. Ứng dụng đã được kiểm tra trên Galaxy S20 FE (Android 13) với ứng dụng Điện thoại và Tin nhắn của Samsung và KakaoTalk.
 - Sau khi khởi động lại, hoặc nếu ứng dụng bị buộc dừng, các thông báo đang chờ và các lần thử lại có thể bị mất.
 - Khi nhiều cuộc gọi nhỡ được gộp vào một thông báo ("3 cuộc gọi nhỡ"), chỉ cuộc gọi gần nhất được dùng.
+
+## 14. Liên hệ
+
+Hãy gửi câu hỏi, báo lỗi, góp ý và sửa bản dịch qua [GitHub Issues](https://github.com/textrix/missrelay-pub/issues/new/choose). Chọn biểu mẫu phù hợp và điền đầy đủ các mục. Bạn có thể viết bằng tiếng Việt.
+
+Issue ở chế độ công khai, ai cũng xem được. Tuyệt đối không đăng những thông tin sau, hãy thay bằng `xxx`, kể cả trong ảnh chụp màn hình: token bot, mật khẩu ứng dụng, ID trò chuyện riêng, địa chỉ email, số điện thoại, tên trong danh bạ, nội dung tin nhắn.
+
+Với nội dung không thể chia sẻ công khai, hãy dùng địa chỉ email trong [Chính sách quyền riêng tư (tiếng Anh)](https://textrix.github.io/missrelay-pub/privacy/).

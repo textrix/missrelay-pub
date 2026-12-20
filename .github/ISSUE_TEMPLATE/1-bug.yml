@@ -1,0 +1,130 @@
+name: Bug report
+description: Something doesn't work as the user guide says.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. You can write in English or in your own language.
+
+        **Issues are public.** Never post your bot token, app password, chat ID, email addresses, phone numbers, contact names or message content. Replace them with `xxx`, also in screenshots.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Missed calls
+        - SMS
+        - Other apps (messengers)
+        - Sending to Telegram
+        - Sending by email
+        - Find chat ID automatically
+        - Pro purchase
+        - Settings screen / language
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      description: Phone settings → Apps → MissRelay shows the version at the bottom.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model
+      placeholder: "Samsung Galaxy S20 FE (SM-G781N)"
+    validations:
+      required: true
+  - type: dropdown
+    id: android
+    attributes:
+      label: Android version
+      options:
+        - "12"
+        - "13"
+        - "14"
+        - "15"
+        - "16"
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Receive via
+      multiple: true
+      options:
+        - Telegram
+        - Email
+    validations:
+      required: true
+  - type: input
+    id: mail_service
+    attributes:
+      label: Email service (if email)
+      description: The service picked in the app, for example Gmail, iCloud, GMX, Custom (port 465 or 587).
+      placeholder: "Gmail"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Forwarding mode
+      options:
+        - Forward immediately
+        - Forward if unread
+        - Not related
+    validations:
+      required: true
+  - type: input
+    id: source_app
+    attributes:
+      label: App the notification came from
+      description: Phone, SMS or messenger app, with its version if you know it.
+      placeholder: "WhatsApp 2.25.x / Samsung Messages / Google Phone"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Turn on Forward if unread for SMS, wait 5 minutes
+        2. Send an SMS to this phone from another phone, don't open it
+        3. Wait 6 minutes
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Include any message the app showed, exactly as shown.
+    validations:
+      required: true
+  - type: input
+    id: status
+    attributes:
+      label: Status line
+      description: The line under the Telegram or email settings, exactly as shown.
+      placeholder: "Last forward · retrying in 5 min"
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots help. Crop or blur personal details first.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed tokens, passwords, chat IDs, addresses, phone numbers, names and message content.
+          required: true
+        - label: I checked the Troubleshooting section of the user guide and searched existing issues.
+          required: true

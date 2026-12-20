@@ -11,6 +11,11 @@ Missed calls, SMS and messenger notifications, forwarded to **your own** Telegra
 - Choose which apps to forward, and whether to include the sender and message.
 - Free for calls, SMS and one other app via Telegram. **MissRelay Pro** (one-time purchase) adds email, unlimited apps and more.
 
-[Privacy Policy](privacy/) · [사용 설명서 (한국어)](ko/manual/) · [개인정보처리방침](ko/privacy/)
+[User guide](manual/) · [Privacy Policy](privacy/)
+
+User guide in other languages:
+[Español](es/manual/) · [Português (Brasil)](pt-BR/manual/) · [Français](fr/manual/) · [Deutsch](de/manual/) · [Türkçe](tr/manual/) · [Русский](ru/manual/) · [Українська](uk/manual/) · [Bahasa Indonesia](id/manual/) · [Tiếng Việt](vi/manual/) · [한국어](ko/manual/) · [日本語](ja/manual/)
+
+한국어: [사용 설명서](ko/manual/) · [개인정보처리방침](ko/privacy/)
 
 Contact: t3xtrix@gmail.com

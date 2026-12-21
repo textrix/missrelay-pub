@@ -161,6 +161,20 @@ Der **Betreff ist die erste Zeile** des weitergeleiteten Texts, der Rest steht i
   - Besonders praktisch bei Messengern, die die Benachrichtigung auf dem Smartphone entfernen, wenn du den Chat am Computer liest.
   - Im Energiesparmodus kann es ein paar Minuten später ankommen.
 
+### 5-5. Akku
+
+Schalte **Benachrichtigen, wenn der Akku schwach ist** ein, wähle die Stufen neben **Benachrichtigen bei** (20 % und 10 % sind vorausgewählt) und tippe auf **Einstellungen speichern**.
+
+- Jede Stufe wird pro Entladung **nur einmal** gesendet. Schwankt der Akku um 20 %, kommt sie nicht erneut.
+- Beim Laden wird nichts gesendet. Nach dem Laden auf 10 % über einer Stufe (z. B. auf 30 % für die 20-%-Meldung) kann sie wieder gesendet werden.
+- **Benachrichtigen, wenn voll geladen** sendet eine Nachricht pro Ladevorgang. Handys, die zum Schutz des Akkus früher aufhören zu laden, melden eventuell nie „voll“.
+- Das Handy meldet MissRelay jede Änderung des Akkustands. Die App fragt nicht regelmäßig nach und verbraucht daher kaum Akku.
+- Akku-Meldungen sind kostenlos und gehen an denselben Telegram-Chat bzw. dieselbe E-Mail, nur wenn **Automatisch weiterleiten** eingeschaltet ist.
+
+```
+Akku schwach · 10 %
+```
+
 ## 6. So sehen weitergeleitete Nachrichten aus
 
 Die erste Zeile lautet `Art · Absender · Chatname`, der Inhalt beginnt in der nächsten Zeile (enthalten ist nur, was du eingeschaltet hast).
@@ -229,6 +243,7 @@ Unter **Sprache** oben im Einstellungsbildschirm kannst du „Systemstandard“ 
 | Empfang per E-Mail, auch zusammen mit Telegram | | ✓ |
 | Sofort / wenn ungelesen weiterleiten | ✓ | ✓ |
 | Absender und Inhalt mitsenden | ✓ | ✓ |
+| Akku-Meldungen | ✓ | ✓ |
 | Nummern statt Namen, zu ignorierende Nummern | | ✓ |
 | Andere Benachrichtigungen als Nachrichten weiterleiten | | ✓ |
 

@@ -161,6 +161,20 @@ Khi bạn nhập địa chỉ, dịch vụ sẽ được chọn tự động và
   - Đặc biệt hữu ích với các ứng dụng nhắn tin tự xóa thông báo trên điện thoại khi bạn đọc cuộc trò chuyện trên máy tính.
   - Khi điện thoại đang tiết kiệm pin, cảnh báo có thể trễ vài phút.
 
+### 5-5. Pin
+
+Bật **Báo khi pin yếu**, chọn các mức cạnh **Báo ở mức** (mặc định 20% và 10%) rồi nhấn **Lưu cài đặt**.
+
+- Mỗi mức chỉ gửi **một lần** cho mỗi lần xả pin. Pin lên xuống quanh 20% cũng không gửi lại.
+- Không gửi gì khi đang sạc. Sau khi sạc cao hơn một mức 10% (ví dụ lên 30% với mức 20%), mức đó có thể được gửi lại.
+- **Báo khi sạc đầy** gửi một tin cho mỗi lần sạc. Điện thoại dừng sạc sớm để bảo vệ pin có thể không bao giờ báo đầy.
+- Điện thoại tự báo cho MissRelay mỗi khi pin thay đổi. Ứng dụng không kiểm tra định kỳ nên gần như không tốn pin.
+- Thông báo pin miễn phí và gửi tới cùng cuộc trò chuyện Telegram hoặc email, chỉ khi **Tự động chuyển tiếp** đang bật.
+
+```
+Pin yếu · 10%
+```
+
 ## 6. Tin nhắn chuyển tiếp trông như thế nào
 
 Dòng đầu tiên là `loại · người gửi · tên cuộc trò chuyện`, nội dung bắt đầu từ dòng tiếp theo (chỉ gồm các mục bạn đã bật).
@@ -229,6 +243,7 @@ Trong mục **Ngôn ngữ** ở đầu màn hình cài đặt, hãy chọn Mặc
 | Nhận qua email, kể cả cùng lúc với Telegram | | ✓ |
 | Chuyển tiếp ngay / nếu chưa đọc | ✓ | ✓ |
 | Kèm người gửi và nội dung | ✓ | ✓ |
+| Thông báo pin | ✓ | ✓ |
 | Hiện số thay cho tên, số cần bỏ qua | | ✓ |
 | Chuyển tiếp thông báo không phải tin nhắn | | ✓ |
 

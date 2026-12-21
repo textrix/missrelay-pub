@@ -161,6 +161,20 @@ The **subject is the first line** of the forwarded text and the body is the rest
   - Especially useful for messengers that clear the phone's notification when you read the chat on a computer.
   - In battery-saving states it may be a few minutes late.
 
+### 5-5. Battery
+
+Turn on **Alert when the battery runs low**, pick levels next to **Alert at** (20% and 10% are on by default) and tap **Save settings**.
+
+- Each level is sent **once** per discharge. Hovering around 20% doesn't send it again.
+- Nothing is sent while charging. After charging to 10% above a level (for example to 30% for the 20% alert), that level can be sent again.
+- **Alert when fully charged** sends one message per charge. Phones that stop charging early to protect the battery may never report a full charge.
+- The phone tells MissRelay whenever the battery level changes. The app doesn't check on a timer, so it uses almost no battery.
+- Battery alerts are free and go to the same Telegram chat or email, only while **Auto-forward** is on.
+
+```
+Battery low · 10%
+```
+
 ## 6. What forwarded messages look like
 
 The first line is `type · sender · chat name`, and the content starts on the next line (only the items you turned on are included).
@@ -229,6 +243,7 @@ Under **Language** at the top of the settings screen, choose System default or o
 | Receive by email, also together with Telegram | | ✓ |
 | Forward immediately / if unread | ✓ | ✓ |
 | Include sender and content | ✓ | ✓ |
+| Battery alerts | ✓ | ✓ |
 | Numbers instead of names, numbers to ignore | | ✓ |
 | Forward non-message notifications | | ✓ |
 

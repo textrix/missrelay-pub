@@ -161,6 +161,20 @@ El **asunto es la primera línea** del texto reenviado y el cuerpo es el resto. 
   - Es muy útil con las apps de mensajería que borran la notificación del teléfono cuando lees el chat en una computadora.
   - Con el ahorro de batería activo, puede llegar unos minutos tarde.
 
+### 5-5. Batería
+
+Activa **Avisar cuando quede poca batería**, elige los niveles junto a **Avisar al** (20 % y 10 % vienen activados) y toca **Guardar ajustes**.
+
+- Cada nivel se envía **una sola vez** por descarga. Si la batería sube y baja alrededor del 20 %, no se vuelve a enviar.
+- No se envía nada mientras se carga. Tras cargar un 10 % por encima de un nivel (por ejemplo, hasta el 30 % para el aviso del 20 %), ese nivel puede volver a enviarse.
+- **Avisar cuando termine de cargar** envía un mensaje por carga. Los teléfonos que dejan de cargar antes para proteger la batería quizá nunca indiquen carga completa.
+- El teléfono avisa a MissRelay cada vez que cambia la batería. La app no comprueba nada periódicamente, así que casi no gasta batería.
+- Los avisos de batería son gratis y llegan al mismo chat de Telegram o correo, solo con **Reenvío automático** activado.
+
+```
+Batería baja · 10 %
+```
+
 ## 6. Cómo se ven los mensajes reenviados
 
 La primera línea es `tipo · remitente · nombre del chat`, y el contenido empieza en la línea siguiente (solo se incluyen los elementos que activaste).
@@ -229,6 +243,7 @@ En **Idioma**, en la parte de arriba de la pantalla de ajustes, elige Predetermi
 | Recibir por correo, también junto con Telegram | | ✓ |
 | Reenviar al instante / si no se lee | ✓ | ✓ |
 | Incluir remitente y contenido | ✓ | ✓ |
+| Avisos de batería | ✓ | ✓ |
 | Números en vez de nombres, números a ignorar | | ✓ |
 | Reenviar notificaciones que no son mensajes | | ✓ |
 

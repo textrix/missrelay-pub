@@ -161,6 +161,20 @@ Adresinizi girdiğinizde hizmet otomatik olarak seçilir ve kurulum adımları e
   - Sohbeti bilgisayarda okuduğunuzda telefondaki bildirimi kaldıran mesajlaşma uygulamalarında özellikle işe yarar.
   - Pil tasarrufu durumlarında birkaç dakika gecikebilir.
 
+### 5-5. Pil
+
+**Pil azaldığında bildir** seçeneğini açın, **Bildirilecek seviyeler** yanındaki seviyeleri seçin (varsayılan %20 ve %10) ve **Ayarları kaydet**'e dokunun.
+
+- Her seviye her boşalmada **yalnızca bir kez** gönderilir. Pil %20 civarında inip çıksa da yeniden gönderilmez.
+- Şarj sırasında hiçbir şey gönderilmez. Bir seviyenin %10 üzerine şarj edildikten sonra (ör. %20 için %30'a kadar) o seviye yeniden gönderilebilir.
+- **Şarj tamamlanınca bildir** her şarjda bir mesaj gönderir. Pili korumak için şarjı erken durduran telefonlar hiçbir zaman "dolu" bildirmeyebilir.
+- Telefon, pil her değiştiğinde MissRelay'e haber verir. Uygulama düzenli aralıklarla kontrol etmez, bu yüzden neredeyse hiç pil harcamaz.
+- Pil bildirimleri ücretsizdir ve yalnızca **Otomatik iletme** açıkken aynı Telegram sohbetine veya e-postaya gider.
+
+```
+Pil zayıf · %10
+```
+
 ## 6. İletilen mesajlar nasıl görünür
 
 İlk satır `tür · gönderen · sohbet adı` biçimindedir ve içerik bir sonraki satırda başlar (yalnızca açtığınız öğeler eklenir).
@@ -229,6 +243,7 @@ Ayarlar ekranının üstündeki **Dil** bölümünden Sistem varsayılanı seçe
 | E-posta ile alma, Telegram ile birlikte de | | ✓ |
 | Hemen ilet / Okunmadıysa ilet | ✓ | ✓ |
 | Gönderen ve içerik ekleme | ✓ | ✓ |
+| Pil bildirimleri | ✓ | ✓ |
 | Ad yerine numara, yok sayılacak numaralar | | ✓ |
 | Mesaj dışı bildirimleri iletme | | ✓ |
 

@@ -161,6 +161,20 @@ L'**objet correspond à la première ligne** du texte transféré et le corps co
   - Particulièrement utile pour les messageries qui effacent la notification du téléphone quand vous lisez la discussion sur un ordinateur.
   - En mode économie de batterie, l'envoi peut avoir quelques minutes de retard.
 
+### 5-5. Batterie
+
+Activez **Alerter quand la batterie est faible**, choisissez les seuils à côté de **Alerter à** (20 % et 10 % sont cochés par défaut), puis touchez **Enregistrer les paramètres**.
+
+- Chaque seuil n'est envoyé **qu'une fois** par décharge. Osciller autour de 20 % ne le renvoie pas.
+- Rien n'est envoyé pendant la charge. Après une recharge de 10 % au-dessus d'un seuil (par exemple jusqu'à 30 % pour l'alerte à 20 %), ce seuil peut être renvoyé.
+- **Alerter quand la charge est terminée** envoie un message par charge. Les téléphones qui arrêtent la charge plus tôt pour protéger la batterie peuvent ne jamais signaler une charge complète.
+- Le téléphone prévient MissRelay à chaque changement de batterie. L'appli ne vérifie rien à intervalles réguliers et ne consomme donc presque pas de batterie.
+- Les alertes de batterie sont gratuites et arrivent dans le même chat Telegram ou la même boîte mail, seulement si **Transfert automatique** est activé.
+
+```
+Batterie faible · 10 %
+```
+
 ## 6. À quoi ressemblent les messages transférés
 
 La première ligne est `type · expéditeur · nom de la discussion`, et le contenu commence à la ligne suivante (seuls les éléments que vous avez activés sont inclus).
@@ -229,6 +243,7 @@ Sous **Langue**, en haut de l'écran des paramètres, choisissez « Langue par d
 | Réception par e-mail, aussi en même temps que Telegram | | ✓ |
 | Transférer immédiatement / si non lu | ✓ | ✓ |
 | Inclure l'expéditeur et le contenu | ✓ | ✓ |
+| Alertes de batterie | ✓ | ✓ |
 | Numéros au lieu des noms, numéros à ignorer | | ✓ |
 | Transférer les notifications autres que les messages | | ✓ |
 

@@ -161,6 +161,20 @@ O **assunto é a primeira linha** do texto encaminhado e o corpo é o resto. O n
   - É especialmente útil com apps de mensagens que limpam a notificação do celular quando você lê o chat no computador.
   - Com a economia de bateria ativa, pode atrasar alguns minutos.
 
+### 5-5. Bateria
+
+Ative **Avisar quando a bateria estiver fraca**, escolha os níveis ao lado de **Avisar em** (20% e 10% vêm ativados) e toque em **Salvar configurações**.
+
+- Cada nível é enviado **uma vez só** por descarga. Se a bateria oscilar em torno de 20%, ele não é reenviado.
+- Nada é enviado durante o carregamento. Depois de carregar 10% acima de um nível (por exemplo, até 30% para o aviso de 20%), esse nível pode ser enviado de novo.
+- **Avisar quando terminar de carregar** envia uma mensagem por carga. Celulares que param de carregar antes para proteger a bateria podem nunca indicar carga completa.
+- O celular avisa o MissRelay sempre que a bateria muda. O app não verifica nada periodicamente, então quase não gasta bateria.
+- Os avisos de bateria são gratuitos e vão para o mesmo chat do Telegram ou e-mail, só com **Encaminhamento automático** ativado.
+
+```
+Bateria fraca · 10%
+```
+
 ## 6. Como ficam as mensagens encaminhadas
 
 A primeira linha é `tipo · remetente · nome do chat`, e o conteúdo começa na linha seguinte (só entram os itens que você ativou).
@@ -229,6 +243,7 @@ Em **Idioma**, no topo da tela de configurações, escolha Padrão do sistema ou
 | Receber por e-mail, também junto com o Telegram | | ✓ |
 | Encaminhar na hora / se não lida | ✓ | ✓ |
 | Incluir remetente e conteúdo | ✓ | ✓ |
+| Avisos de bateria | ✓ | ✓ |
 | Números em vez de nomes, números a ignorar | | ✓ |
 | Encaminhar notificações que não são mensagens | | ✓ |
 

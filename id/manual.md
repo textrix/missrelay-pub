@@ -161,6 +161,20 @@ Saat Anda memasukkan alamat, layanan dipilih otomatis dan langkah-langkah penyia
   - Sangat berguna untuk messenger yang menghapus notifikasi di ponsel saat Anda membaca chat di komputer.
   - Saat ponsel dalam mode hemat baterai, pengiriman bisa terlambat beberapa menit.
 
+### 5-5. Baterai
+
+Aktifkan **Beri tahu saat baterai lemah**, pilih level di samping **Beri tahu pada** (20% dan 10% aktif secara bawaan), lalu ketuk **Simpan setelan**.
+
+- Setiap level dikirim **sekali saja** per pengosongan. Jika baterai naik turun di sekitar 20%, tidak dikirim lagi.
+- Tidak ada yang dikirim saat mengisi daya. Setelah diisi 10% di atas suatu level (misalnya sampai 30% untuk level 20%), level itu bisa dikirim lagi.
+- **Beri tahu saat terisi penuh** mengirim satu pesan per pengisian. Ponsel yang berhenti mengisi lebih awal untuk melindungi baterai mungkin tidak pernah melaporkan penuh.
+- Ponsel memberi tahu MissRelay setiap kali baterai berubah. Aplikasi tidak memeriksa secara berkala, jadi hampir tidak memakai baterai.
+- Pemberitahuan baterai gratis dan dikirim ke chat Telegram atau email yang sama, hanya saat **Teruskan otomatis** aktif.
+
+```
+Baterai lemah · 10%
+```
+
 ## 6. Tampilan pesan yang diteruskan
 
 Baris pertama berbentuk `jenis · pengirim · nama chat`, dan isinya dimulai di baris berikutnya (hanya item yang Anda aktifkan yang disertakan).
@@ -229,6 +243,7 @@ Di **Bahasa** di bagian atas layar setelan, pilih Default sistem atau salah satu
 | Menerima lewat email, juga bersamaan dengan Telegram | | ✓ |
 | Langsung teruskan / jika belum dibaca | ✓ | ✓ |
 | Sertakan pengirim dan isi | ✓ | ✓ |
+| Pemberitahuan baterai | ✓ | ✓ |
 | Nomor sebagai ganti nama, nomor yang diabaikan | | ✓ |
 | Teruskan notifikasi selain pesan | | ✓ |
 

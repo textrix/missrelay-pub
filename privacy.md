@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # MissRelay Privacy Policy
 
-Effective date: December 20, 2026 · [한국어](../ko/privacy/)
+Effective date: December 21, 2026 · [한국어](../ko/privacy/)
 
 MissRelay ("the app") forwards notifications from your phone to destinations that **you** set up: your own Telegram bot chat and/or your own email account. This policy explains what the app reads, where it sends it, and what it keeps.
 
@@ -23,6 +23,8 @@ With your permission (Android "Notification access"), the app can read notificat
 - message notifications from your default SMS app,
 - notifications from other apps that you choose in the app.
 
+If you turn on battery alerts, the app also receives the battery level and charging state that Android announces to all apps.
+
 Other notifications are ignored. The app does not read your contacts, call log, SMS database or files.
 
 ## What the app sends, and to whom
@@ -32,7 +34,7 @@ When a notification matches your rules, the app sends a short text to the destin
 - **Telegram:** to the Telegram Bot API (`api.telegram.org`) using your bot token, delivered to the chat ID you entered. Telegram's handling of this data is described in the [Telegram Privacy Policy](https://telegram.org/privacy).
 - **Email:** to the SMTP server of the email provider you chose, signed in with your email address and app password, and addressed to the recipient you entered. Your email provider's privacy policy applies.
 
-By default the text says only what kind of notification arrived (for example "Missed call" or "SMS"). The sender's name or number and the message content are included **only if you turn those options on**. All connections use TLS encryption.
+By default the text says only what kind of notification arrived (for example "Missed call" or "SMS"). The sender's name or number and the message content are included **only if you turn those options on**. Battery alerts, if turned on, contain only the battery level (for example "Battery low · 10%"). All connections use TLS encryption.
 
 The developer does not receive, see or store any of this.
 
